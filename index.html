@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Accessible Nature Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link: only visible on focus -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <img src="dedpool1.jpg" alt="Nature Explorer logo" />
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="parks.html">Parks</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Welcome to Nature Explorer</h1>
+    <p>Discover beautiful parks and trails with accessible design.</p>
+
+    <!-- Grid layout -->
+    <section aria-labelledby="featured-title">
+      <h2 id="featured-title">Featured Parks</h2>
+      <div class="grid">
+        <article>
+          <img src="dedpool2.jpg" alt="Green forest" />
+          <h3>Evergreen Forest</h3>
+          <p>Peaceful trails among tall pines.</p>
+        </article>
+        <article>
+          <img src="dedpool3.jpg" alt="Blue lake" />
+          <h3>Crystal Lake</h3>
+          <p>Relax by the water with family-friendly amenities.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Flex layout -->
+    <section aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Photo Highlights</h2>
+      <div class="flex">
+        <figure>
+          <img src="dedpool4.jpg" alt="Trail in autumn" />
+          <figcaption>Autumn Trail</figcaption>
+        </figure>
+        <figure>
+          <img src="dedpool5.jpg" alt="Tent under stars" />
+          <figcaption>Starry Campsite</figcaption>
+        </figure>
+        <figure>
+          <img src="dedpool6.jpg" alt="Waterfall" />
+          <figcaption>Hidden Waterfall</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Nature Explorer</p>
+  </footer>
+</body>
+</html>
